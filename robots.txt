@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://brainsong-thebrainsong.com/sitemap.xml
